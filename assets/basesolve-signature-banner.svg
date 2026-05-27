@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200">
+  <!-- BaseSolve Logo Section -->
+  <g id="basesolve-logo">
+    <!-- Purple boxes (B logo) -->
+    <rect x="30" y="30" width="12" height="12" fill="#C1406B" rx="2"/>
+    <rect x="30" y="48" width="12" height="12" fill="#E85C96" rx="2"/>
+    <rect x="30" y="66" width="12" height="12" fill="#ED5397" rx="2"/>
+    <rect x="48" y="30" width="12" height="12" fill="#C1406B" rx="2"/>
+    <rect x="48" y="48" width="12" height="12" fill="#E85C96" rx="2"/>
+    <rect x="48" y="66" width="12" height="12" fill="#ED5397" rx="2"/>
+    <rect x="66" y="30" width="12" height="12" fill="#C1406B" rx="2"/>
+    <rect x="66" y="48" width="12" height="12" fill="#E85C96" rx="2"/>
+    <rect x="66" y="66" width="12" height="12" fill="#ED5397" rx="2"/>
+    
+    <!-- BaseSolve Text -->
+    <text x="95" y="75" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#652E8F">Base</text>
+    <text x="170" y="75" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#E85C96">Solve</text>
+  </g>
+  
+  <!-- Tagline Section -->
+  <g id="tagline">
+    <text x="95" y="95" font-family="Arial, sans-serif" font-size="10" fill="#7454EE">From a spark to 7 years of</text>
+    <text x="95" y="108" font-family="Arial, sans-serif" font-size="10" fill="#7454EE">Learning, Innovating, Evolving...</text>
+    <text x="95" y="121" font-family="Arial, sans-serif" font-size="9" fill="#545454">Celebrating the ones who have made it possible</text>
+  </g>
+  
+  <!-- Partner Logos Section -->
+  <g id="partners" transform="translate(95, 140)">
+    <!-- AUGMET -->
+    <text x="0" y="15" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333">AUGMET</text>
+    
+    <!-- GENOMEONE -->
+    <text x="70" y="15" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#333">GENOMEONE</text>
+    
+    <!-- VERA AI -->
+    <text x="170" y="15" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#ED5397">VERA AI</text>
+    
+    <!-- BIOMETRIC -->
+    <text x="260" y="15" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#0CC0DF">BIOMETRIC</text>
+    
+    <!-- Contact Info -->
+    <text x="380" y="15" font-family="Arial, sans-serif" font-size="7" fill="#545454">www.basesolve.com</text>
+    <text x="380" y="28" font-family="Arial, sans-serif" font-size="7" fill="#545454">505-506, off Sindhubhavan Road</text>
+  </g>
+  
+  <!-- Social Media Icons -->
+  <g id="social" transform="translate(700, 145)">
+    <!-- Instagram -->
+    <circle cx="0" cy="0" r="8" fill="#ED5397" opacity="0.1"/>
+    <text x="-2" y="3" font-family="Arial, sans-serif" font-size="8" fill="#ED5397">f</text>
+    
+    <!-- LinkedIn -->
+    <circle cx="25" cy="0" r="8" fill="#007AB9" opacity="0.1"/>
+    <text x="23" y="3" font-family="Arial, sans-serif" font-size="8" fill="#007AB9">in</text>
+    
+    <!-- Twitter -->
+    <circle cx="50" cy="0" r="8" fill="#1DA1F2" opacity="0.1"/>
+    <text x="48" y="3" font-family="Arial, sans-serif" font-size="8" fill="#1DA1F2">𝕏</text>
+  </g>
+</svg>
